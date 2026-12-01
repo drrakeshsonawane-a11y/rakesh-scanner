@@ -1,0 +1,23 @@
+symbol,close,ema20,ema50,ema200,ema_stack,pct_from_52w,near_52w,vol_ratio,vol_contracted,atr_ratio,atr_contracted,nr7,inside_bar,nr7_ib,rs_rank,daily_rsi,weekly_rsi,rsi_alert,entry_trigger,stop_loss,score
+DRREDDY,1381.7,1365.23,1308.44,1258.65,True,1.89,True,0.58,True,1.0,False,False,False,False,87,61.4,69.3,,1401.2,1373.33,6
+DIVISLAB,11560.0,10906.96,10112.47,8311.74,True,2.23,True,1.0,False,0.77,False,False,False,False,99,70.2,79.1,⚠️ W RSI>75,11736.72,11518.47,5
+KOTAKBANK,500.0,486.9,459.61,422.35,True,4.12,True,0.73,False,1.15,False,False,False,False,97,63.1,76.3,⚠️ W RSI>75,509.21,499.3,5
+TECHM,906.95,886.0,852.61,780.07,True,2.97,True,0.85,False,1.29,False,False,False,False,95,59.1,65.1,,935.63,906.04,5
+COFORGE,2071.0,2034.09,1958.0,1729.03,True,5.24,True,2.36,False,1.61,False,False,True,False,91,55.8,67.6,,2093.09,2017.98,5
+ICICIBANK,1593.4,1551.88,1476.54,1394.15,True,3.55,True,1.27,False,1.31,False,False,False,False,89,61.3,73.4,,1617.62,1583.32,5
+SBIN,1123.9,1082.04,1038.16,1012.89,True,7.33,True,1.0,False,1.09,False,False,False,False,85,66.0,68.4,,1148.65,1121.93,5
+APOLLOHOSP,9128.0,8762.54,8559.71,8286.89,True,3.0,True,1.17,False,1.21,False,False,False,False,83,64.9,65.9,,9311.8,9102.39,4
+AXISBANK,1380.1,1343.3,1297.4,1273.97,True,5.4,True,1.75,False,1.59,False,False,False,False,81,59.2,64.6,,1409.11,1378.62,4
+ULTRACEMCO,12578.0,12228.51,11745.28,11529.56,True,3.16,True,1.05,False,1.09,False,False,False,False,79,62.2,66.6,,12846.83,12459.53,4
+EICHERMOT,8003.5,7787.55,7590.58,7402.5,True,4.26,True,1.3,False,0.81,False,False,False,False,77,59.8,64.9,,8188.68,7995.5,4
+PERSISTENT,6320.0,6034.54,5843.29,5515.97,True,3.55,True,1.58,False,1.51,False,False,False,False,75,65.1,64.6,,6326.32,6166.83,4
+SUNPHARMA,1899.9,1861.22,1843.82,1819.97,True,7.18,True,1.05,False,0.83,False,True,False,False,61,60.9,56.9,,1919.22,1888.61,4
+LT,4108.5,4068.73,3969.06,3925.49,True,6.56,True,0.7,False,1.03,False,True,False,False,51,57.7,59.7,,4157.85,4100.9,4
+ADANIPORTS,1880.0,1885.92,1833.69,1711.62,False,5.0,True,1.23,False,0.89,False,False,False,False,93,51.7,66.8,,1947.25,1876.42,3
+GRASIM,3124.2,3091.8,3081.64,3026.92,True,8.41,True,0.99,False,1.0,False,False,False,False,67,54.1,55.9,,3224.22,3106.89,3
+BAJFINANCE,1080.0,1068.94,1036.03,1005.95,True,8.19,True,1.05,False,1.19,False,False,False,False,65,54.6,63.4,,1107.31,1077.92,3
+HDFCBANK,857.25,800.36,763.21,784.7,False,14.36,True,1.65,False,1.45,False,True,True,True,63,71.0,63.8,,867.12,854.44,3
+PIDILITIND,1594.8,1559.79,1544.84,1524.07,True,6.6,True,1.25,False,0.91,False,False,False,False,59,57.8,58.6,,1613.11,1565.43,3
+CHOLAFIN,1802.0,1787.22,1737.43,1703.76,True,7.71,True,0.82,False,1.11,False,False,False,False,57,55.3,58.8,,1853.15,1790.21,3
+HEROMOTOCO,5701.0,5461.3,5351.67,5280.19,True,7.68,True,1.43,False,0.93,False,False,False,False,53,63.7,61.4,,5853.85,5694.3,3
+CIPLA,1439.9,1405.06,1389.69,1396.4,False,5.6,True,1.33,False,1.23,False,True,True,True,34,63.2,57.9,,1454.45,1433.47,3
